@@ -7,7 +7,7 @@ which does not produce the desired results (perhaps only with the `-s` switch).
 
 ## Linux
 
-### Console without GUI (no Wayland nor X)
+### Console (no Wayland nor X)
 
 Use fonts e.g.:
 * setfont Uni2-VGA14
